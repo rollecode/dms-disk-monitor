@@ -3,6 +3,7 @@
   "name": "Disk Monitor",
   "description": "Disk usage as an animated progress bar in the DankBar",
   "version": "1.2.0",
+  "requires_dms": ">=2.0.0",
   "author": "Rolle Laukkarinen",
   "icon": "hard_drive",
   "type": "widget",
